@@ -1,0 +1,13 @@
+# Python virtual environment (rebuild with: pip install -r vision/requirements.txt)
+.venv/
+__pycache__/
+*.pyc
+
+# PlatformIO build output
+firmware/.pio/
+
+# Editor settings
+.vscode/
+
+# Personal working notes, not part of the submission
+CLAUDE.md
