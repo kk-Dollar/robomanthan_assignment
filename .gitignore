@@ -13,3 +13,7 @@ firmware/include/secrets.h
 
 # Personal working notes, not part of the submission
 CLAUDE.md
+
+# Raw recordings (only the merged demo.mp4 is committed)
+media/*.webm
+media/WhatsApp*
