@@ -4,6 +4,12 @@ A laptop webcam watches my hand. The number of raised fingers sets the speed of 
 
 Demo video: [media/demo.mp4](media/demo.mp4) (screen recording, with the motor in the top-right corner)
 
+
+
+https://github.com/user-attachments/assets/3d8f3a99-2e8b-43a6-a9e5-3f7c3e3a3e39
+
+
+
 ![Hardware setup](media/setup.jpg)
 
 ## How it works
