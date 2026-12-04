@@ -1,0 +1,69 @@
+{
+	"folders": [
+		{
+			"path": ".."
+		},
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"ROS2.distro": "humble",
+		"python.autoComplete.extraPaths": [
+			"/home/krishna/pico_ws/install/whycode_interfaces/local/lib/python3.10/dist-packages",
+			"/home/krishna/pico_ws/install/waypoint_navigation/local/lib/python3.10/dist-packages",
+			"/home/krishna/pico_ws/install/swift_msgs/local/lib/python3.10/dist-packages",
+			"/home/krishna/pico_ws/install/mav_planning_msgs/local/lib/python3.10/dist-packages",
+			"/home/krishna/pico_ws/install/mav_msgs/local/lib/python3.10/dist-packages",
+			"/home/krishna/pico_ws/install/error_msg/local/lib/python3.10/dist-packages",
+			"/home/krishna/pico_ws/install/controller_msg/local/lib/python3.10/dist-packages",
+			"/home/krishna/microros_ws/install/micro_ros_msgs/lib/python3.10/site-packages",
+			"/home/krishna/ros2_ws/install/vision_description/lib/python3.10/site-packages",
+			"/home/krishna/ros2_ws/install/noxbot_description_description/lib/python3.10/site-packages",
+			"/home/krishna/ros2_ws/install/noxbot_arm_interfaces/local/lib/python3.10/dist-packages",
+			"/home/krishna/ros2_ws/install/bt_action_server/lib/python3.10/site-packages",
+			"/home/krishna/ros2_ws/install/bitbot4_description/lib/python3.10/site-packages",
+			"/home/krishna/ServoX/ros2_servox_ws/install/servox_description/lib/python3.10/site-packages",
+			"/home/krishna/humanoid_arm/install/openarm_mujoco/lib/python3.10/site-packages",
+			"/home/krishna/rmf_ws/build/rmf_demos_tasks",
+			"/home/krishna/rmf_ws/install/rmf_demos_tasks/lib/python3.10/site-packages",
+			"/home/krishna/rmf_ws/build/rmf_demos_panel",
+			"/home/krishna/rmf_ws/install/rmf_demos_panel/lib/python3.10/site-packages",
+			"/home/krishna/rmf_ws/build/rmf_demos_fleet_adapter",
+			"/home/krishna/rmf_ws/install/rmf_demos_fleet_adapter/lib/python3.10/site-packages",
+			"/home/krishna/rmf_ws/build/rmf_demos_bridges",
+			"/home/krishna/rmf_ws/install/rmf_demos_bridges/lib/python3.10/site-packages",
+			"/opt/ros/humble/lib/python/site-packages",
+			"/opt/ros/humble/lib/python3.10/site-packages",
+			"/opt/ros/humble/local/lib/python3.10/dist-packages"
+		],
+		"python.analysis.extraPaths": [
+			"/home/krishna/pico_ws/install/whycode_interfaces/local/lib/python3.10/dist-packages",
+			"/home/krishna/pico_ws/install/waypoint_navigation/local/lib/python3.10/dist-packages",
+			"/home/krishna/pico_ws/install/swift_msgs/local/lib/python3.10/dist-packages",
+			"/home/krishna/pico_ws/install/mav_planning_msgs/local/lib/python3.10/dist-packages",
+			"/home/krishna/pico_ws/install/mav_msgs/local/lib/python3.10/dist-packages",
+			"/home/krishna/pico_ws/install/error_msg/local/lib/python3.10/dist-packages",
+			"/home/krishna/pico_ws/install/controller_msg/local/lib/python3.10/dist-packages",
+			"/home/krishna/microros_ws/install/micro_ros_msgs/lib/python3.10/site-packages",
+			"/home/krishna/ros2_ws/install/vision_description/lib/python3.10/site-packages",
+			"/home/krishna/ros2_ws/install/noxbot_description_description/lib/python3.10/site-packages",
+			"/home/krishna/ros2_ws/install/noxbot_arm_interfaces/local/lib/python3.10/dist-packages",
+			"/home/krishna/ros2_ws/install/bt_action_server/lib/python3.10/site-packages",
+			"/home/krishna/ros2_ws/install/bitbot4_description/lib/python3.10/site-packages",
+			"/home/krishna/ServoX/ros2_servox_ws/install/servox_description/lib/python3.10/site-packages",
+			"/home/krishna/humanoid_arm/install/openarm_mujoco/lib/python3.10/site-packages",
+			"/home/krishna/rmf_ws/build/rmf_demos_tasks",
+			"/home/krishna/rmf_ws/install/rmf_demos_tasks/lib/python3.10/site-packages",
+			"/home/krishna/rmf_ws/build/rmf_demos_panel",
+			"/home/krishna/rmf_ws/install/rmf_demos_panel/lib/python3.10/site-packages",
+			"/home/krishna/rmf_ws/build/rmf_demos_fleet_adapter",
+			"/home/krishna/rmf_ws/install/rmf_demos_fleet_adapter/lib/python3.10/site-packages",
+			"/home/krishna/rmf_ws/build/rmf_demos_bridges",
+			"/home/krishna/rmf_ws/install/rmf_demos_bridges/lib/python3.10/site-packages",
+			"/opt/ros/humble/lib/python/site-packages",
+			"/opt/ros/humble/lib/python3.10/site-packages",
+			"/opt/ros/humble/local/lib/python3.10/dist-packages"
+		]
+	}
+}
